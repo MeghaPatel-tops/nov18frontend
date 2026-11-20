@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button onclick="promptExample()">Prompt Example</button>
+    <script>
+
+        function promptExample() {
+            //let num = Number(prompt("Enter Your number"));
+            let num = +prompt("Enter Your number") 
+            console.log(typeof (num));
+
+        }
+        let num = 123;
+        num = String(num)
+        console.log(typeof (num))
+
+        let strNum = "abc"
+        strNum = Number(strNum)
+        console.log(strNum);
+
+        console.log(typeof (strNum))
+
+        console.log(123 + "123");
+        console.log(2 + 123 + "123");
+        console.log('3' * '4')
+        console.log('12' / '4')
+        console.log('3' - '4')
+
+        //boolean conversion
+        //truthly value 1,true, ' ','0'
+        //falsy 0,false,""
+        console.log(Boolean('0'))
+
+
+    </script>
+</body>
+
+</html>
