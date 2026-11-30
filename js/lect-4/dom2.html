@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+       <thead>
+         <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Contact</th>
+        </tr>
+       </thead>
+       <tbody id="tdata">
+
+       </tbody>
+
+       
+    </table>
+
+    <img src="download.jpeg" alt="" id="img1">
+    <button onclick="imgChange()">Change Image</button>
+
+    <button onclick="getTable()">
+        GetTable
+    </button>
+
+    <script>
+        function getTable(){
+
+            let str="";
+            for(i=0;i<3;i++){
+                str+=`
+                        <tr>
+                    <td>abc</td>
+                    <td>bc@gmail.com</td>
+                    <td>0909090909</td>
+                </tr>
+                `
+            }
+
+            console.log(str)
+            document.getElementById('tdata').innerHTML=str
+        }
+
+        function imgChange(){
+            const img1= document.getElementById('img1');
+            console.log(img1.getAttribute('src'))
+            img1.setAttribute('src','flwer2.jpeg')
+
+            setTimeout(()=>{
+                img1.removeAttribute('src')
+            },3000)
+        }
+    </script>
+</body>
+</html>

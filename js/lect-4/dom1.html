@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 50px;
+            width: 50px;
+            background-color: red;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <fieldset>
+        <h1>Select Element by id</h1>
+        <p id="first">Welcome to app</p>
+        <h2>Select element by classname</h2>
+        <div class="box">box-1</div>
+        <div class="box">box-2</div>
+        <div class="box">box-3</div>
+        <div class="box">box-4</div>
+        <h2>Select elemnt by queryselector</h2>
+        <img src="download.jpeg" alt="">
+    <button onclick="selectElemets()">click</button>
+    </fieldset>
+
+
+    <script>
+        function selectElemets(){
+            let p1 = document.getElementById('first')
+            console.log(p1)
+
+            //chnage text
+            p1.textContent="Welcme to tops tech js tutorilas"
+
+            let boxArray = document.getElementsByClassName('box')
+            console.log(boxArray);
+
+            let img = document.querySelector('#first');
+            console.log(img)
+            
+        }
+    </script>
+</body>
+</html>

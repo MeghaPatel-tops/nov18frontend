@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let str=`
+            press 1 for addition
+            <br>
+            press 2 for sub
+        `;
+         document.write(str)
+         function calc(){
+             let choice= + prompt("Enter your choice");
+             let a = + prompt("Enter num1");
+             let b = + prompt("Enter num2")
+             
+             switch(choice){
+                 case 1:
+                    document.write(`Addition= ${a+b}`);
+                 break;   
+                  case 2:
+                    document.write(`Substrcation= ${a-b}`);
+                 break; 
+                 default:
+                    document.write(`Enter valid input`);
+
+             }
+         }
+    </script>
+    <button onclick="calc()">
+        click here  
+    </button>
+</body>
+</html>

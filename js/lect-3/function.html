@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function test(){//function definitaion
+            console.log('hello wolrd');
+            
+        }
+
+        test();//calling
+
+        //function with parameter
+        function add(a,b){
+            console.log(`addition of ${a} and ${b}= ${a+b}`)
+        }
+
+        add(12,34)
+        add(1.2,3.4)
+    
+
+        //local varible
+        let x=100;//global varible
+        function printMsg(){
+            let msg = "hello Tops";
+            console.log(msg);
+            console.log(x);
+            
+            
+        }
+        //console.log(msg);
+            
+        printMsg();
+
+        //default value
+        function grertUser(username = "John"){
+            console.log(`Welcome To App:${username}`)
+        }
+
+        grertUser('Megha')
+        grertUser()
+
+        function AreaOfCircle(r){
+            return 3.14*r*r
+        }
+
+        let area=AreaOfCircle(2)
+        console.log(area);
+
+        //function as expression
+
+        let pintMsg = function(){
+            console.log("Function as expression example")
+        }
+        pintMsg()
+
+        //callback
+        function CheckNum(cb1,cb2){
+            let num = + prompt("Enter  num");
+            if(num%2==0){
+                cb1();
+            }
+            else{
+                cb2()
+            }
+            
+        }
+        function even(){
+            console.log('Even number');
+            
+        }
+        function odd(){
+            console.log('Odd number')
+        }
+
+        CheckNum(even,odd)
+        //arrow function
+        let mul = (x,y)=>{
+            console.log(`mulitplication= ${x*y}`);
+            
+        }
+        mul(12,4)
+        
+    </script>
+</body>
+</html>

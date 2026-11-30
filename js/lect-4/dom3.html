@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+        }
+        .light{
+            border: 5px solid black;
+            color: black;
+            background-color: white;
+        }
+        .dark{
+            border: 5px solid gray;
+            color: white;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="box" id="box-1"></div>
+    <button onclick="makeCircle()">
+        Make circle
+    </button>
+
+    <div id="main" class="light">
+        <button onclick="changeTheme()">Chnage theme</button>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident inventore, soluta rem, enim dolore iure accusamus neque ab labore officiis molestiae nostrum! Deleniti perferendis aspernatur ipsum, consequuntur rem harum consectetur.</p>
+    </div>
+
+
+    <script>
+        function makeCircle(){
+            let box1= document.getElementById('box-1');
+            box1.style.borderRadius="50%"
+        }
+
+        function changeTheme(){
+            let main = document.getElementById('main');
+            // main.classList.remove('light');
+            // main.classList.add('dark')
+
+            let classNameOf = main.getAttribute('class');
+            console.log(classNameOf);
+            
+            main.classList.remove(classNameOf=="light"?'light':'dark')
+            main.classList.add(classNameOf=="light"?'dark':'light')
+        }
+    </script>
+</body>
+</html>
