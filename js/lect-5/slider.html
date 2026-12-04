@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .slider{
+            height: 600px;
+            overflow: hidden;
+            position: relative;
+        }
+        .slider img{
+            height: 100%;
+            width: 100%;
+        }
+        .btn{
+            background-color: white;
+            font-size: 1.5em;
+            padding: 10px;
+            position: absolute;
+        }
+        #btn-left{
+            top:50%;
+            left :8%
+        }
+        #btn-right{
+            top:50%;
+            right:8%
+        }
+    </style>
+</head>
+<body>
+    <div class="slider">
+        <div class="btn" id="btn-left"><<</div>
+        <div class="btn" id="btn-right">>></div>
+        <img src="Images/pexels-felipe-vieira-651921657-20066398.jpg" alt="" id="img-1">
+        <img src="Images/pexels-samerdaboul-1005427.jpg" alt="" id="img-2">
+        <img src="Images/pexels-shotbyrain-4705119.jpg" alt="" id="img-3">
+    </div>
+
+    <script>
+        let count=1;
+        document.getElementById('img-2').style.display="none";
+         document.getElementById('img-3').style.display="none";
+        document.getElementById('btn-right').addEventListener('click',function(){
+            
+           
+            let PrevImg = document.getElementById(`img-${count}`);
+            console.log(PrevImg);
+            PrevImg.style.display="none";
+            count++;
+            
+            if(count > 3){
+                count=1;
+            }
+            
+            let newImg=document.getElementById(`img-${count}`);
+            newImg.style.display="block"
+            
+        })
+
+        document.getElementById('btn-left').addEventListener('click',function(){
+           
+              let PrevImg = document.getElementById(`img-${count}`);
+            console.log(PrevImg);
+            PrevImg.style.display="none";
+              console.log(count)
+            if(count <= 1){
+                count=4
+            }
+            console.log("after count",count)
+            count--;
+            
+             let newImg=document.getElementById(`img-${count}`);
+            newImg.style.display="block"
+            console.log(newImg)
+        })
+
+    </script>
+</body>
+</html>

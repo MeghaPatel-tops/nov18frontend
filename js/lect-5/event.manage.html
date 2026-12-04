@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="parent-div" id="parent-div">
+        <button id="btn-child">
+            Click
+        </button>
+    </div>
+
+    <ul id="ulId">
+        <li id="li-1">List-Items-1</li>
+        <li id="li-2">List-Items-2</li>
+        <li id="li-3">List-Items-3</li>
+        <li id="li-4">List-Items-4</li>
+        <li id="li-5">List-Items-5</li>
+    </ul>
+
+    <script>
+        document.getElementById('btn-child').addEventListener('click',function(){
+              console.log("button click");
+               event.stopPropagation();
+        })
+        document.getElementById('parent-div').addEventListener('click',function(){
+              console.log("parent div click");
+        })
+
+        let liArray = document.querySelectorAll('li')
+        for(i=0;i<liArray.length;i++){
+            liArray[i].addEventListener('click',function(event){
+            console.log(event.target);
+            
+        })
+        }
+
+        let parentUl = document.getElementById('ulId');
+        parentUl.addEventListener('click',function(event){
+              if(event.target.tagName=="li"){
+                   console.log(event.target);
+                   
+              }
+        })
+    </script>
+</body>
+</html>
