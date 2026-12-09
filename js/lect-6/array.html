@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let fruits =['apple','banana','kiwi'];
+        console.log(fruits);
+
+        console.log(fruits[0]);
+        console.log(fruits[fruits.length-1]);
+
+        console.log(fruits.at(0));
+        console.log(fruits.at(-1));
+
+        //add element at end
+        fruits.push('mango')
+         console.log(fruits);
+
+        //remove from end
+        fruits.pop();
+        console.log(fruits);
+
+        //unshift
+        fruits.unshift('watermallon');
+         console.log(fruits);
+        
+         //shift
+          fruits.shift();
+         console.log(fruits);
+
+         let fArray = fruits;
+         fArray[1]="Chiku";//refr
+         console.log(fruits);
+
+         //for of
+         for( let f of fruits){
+            console.log(f);
+            
+         }
+          for( let key in fruits){
+            console.log(fruits[key]);
+            
+         }
+        
+        
+    </script>
+</body>
+</html>
