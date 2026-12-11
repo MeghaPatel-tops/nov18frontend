@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let fruist = ['apple','banana','kiwi','mango'];
+
+        //remove element between array
+        fruist.splice(2,1);
+        console.log(fruist);
+
+        //add elemnt inbetween
+        fruist.splice(1,0,"watermallon");
+        console.log(fruist)
+
+        //update elemnt inbetween
+        fruist.splice(2,1,"chiku")
+        console.log(fruist)
+
+        let numArray = [1,4,5,6,7,8,9,9];
+        console.log(numArray);
+        
+        console.log(numArray.slice(1,4));
+
+        let arr1=[1,2];
+        let arr2=[3,4];
+
+        let newarr=arr1.concat(arr2);
+
+        console.log(newarr);
+
+
+        fruist.forEach((index)=>{
+              console.log(index.toUpperCase());
+              
+        })
+
+        let indexVal = fruist.indexOf('mango');
+        console.log("index of ",indexVal);
+
+        let includeVal = fruist.includes('mango');
+        console.log("index of ",includeVal);
+
+        ///map
+        let salary =[10000,12000,30000,34000,45000];
+
+        let newSalary = salary.map((index)=>{
+             index = index + (index*0.10);
+             return index
+        })
+
+        console.log(newSalary)
+
+
+        let numArr= [1,11,2,3,4,22,23,45,5,7]
+        numArr.sort(compare);
+        console.log(numArr,)
+
+        function compare(a, b) {
+  if (a > b) return 1; // if the first value is greater than the second
+  if (a == b) return 0; // if values are equal
+  if (a < b) return -1; // if the first value is less than the second
+}
+
+     numArr.reverse();
+     console.log(numArr);
+
+     let hobbyArray =['sport','dance','music'];
+     //array to str con.
+     let hobbyStr = hobbyArray.join("-");
+     console.log(hobbyStr);
+
+     //split
+     console.log(hobbyStr.split("-"));
+
+
+     //Reduce
+     let TotalVal = salary.reduce((sum,index)=>{
+            sum+=index
+            return sum   
+     },0)
+
+     console.log(TotalVal);
+     
+     
+     
+     
+
+        
+        
+        
+        
+    </script>
+</body>
+</html>
