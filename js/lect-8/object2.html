@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let product ={
+            pname:'laptop',
+            price:210000,
+            qty:12
+        }
+
+        let p1 = product;
+        p1.price=35000;
+
+        console.log(product);
+
+        console.log(p1===product);
+
+        let a={};//any 
+       // let b={};//any
+         let b= a;
+
+        console.log(a==b);
+
+        const pro1={pname:2100};
+        // pro1={pname:2100}
+        pro1.pname="abc"
+
+        let newPro={};
+
+        for(key in product){
+            newPro[key]=product[key]
+        }
+        console.log(newPro);
+
+        console.log(newPro==product);
+
+        newPro['description']="test";
+
+        console.log(product);
+
+        //using assign method
+        let p2={} ;
+         Object.assign(p2,product);
+         console.log(p2);
+         
+        
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>

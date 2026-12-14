@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <fieldset>
+        <legend>Form</legend>
+        <label for="">Username</label>
+         <form action="">
+             <input type="text" name="username" id="" onchange="handleChnage(event)" >
+            <br><br>
+         <label for="">password</label>
+        <input type="password" name="password" id="" onchange="handleChnage(event)"  autocomplete="off" >
+        <br><br>
+        <button onclick="handleClick()">Click</button>
+         </form>
+    </fieldset>
+
+    <script>
+        let user={
+            name:"Megha",
+            email:"m@test.com",
+            address:'101 main street surat'
+            
+        }
+
+        console.log(user);
+        console.log(user.name);
+
+        delete user.address;
+        console.log(user);
+
+        user['contact']="009090909";
+        console.log(user);
+
+        let userData={};
+
+        function handleChnage(event){
+            let key = event.target.name;
+            let val=event.target.value;
+            console.log(key);
+            console.log(val);
+            userData[key]=val;  
+        }
+
+        function handleClick(){
+            console.log(userData);
+            
+        }
+        //proptotype
+        function productCreate(pname,price,qty){
+            return {
+                productName:pname,
+                price:price,
+                qty:qty
+            }
+        }
+        let p1=productCreate('laptop',210000,2);
+        console.log(p1);
+        let p2=productCreate('Mouse',1200,12);
+        console.log(p2);
+
+        console.log("name" in user);
+
+        for(key in user){
+            console.log(`${key}=${user[key]}`);
+            
+        }
+        
+        
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let user={
+            name:"abc",
+            printuser:function(){
+                console.log(this.name);
+                
+            }
+        }
+        user.printuser();
+
+        function makeProduct(pname,price){
+            this.pname=pname;
+            this.price=price;
+        }
+
+        //construct
+        let p1 = new makeProduct('laptop',21000);
+        console.log(p1)
+
+        console.log(user ? user.address :'undefine');
+        console.log(user && user.address );
+        
+        
+    </script>
+</body>
+</html>
