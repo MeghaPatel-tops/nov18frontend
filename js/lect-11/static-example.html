@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class StaticClass{
+           static s=0;
+          
+            constructor(){
+                this.a=0;            
+                this.a++;
+                StaticClass.s= StaticClass.s+1;
+                console.log(`normal varible a=${this.a} and static varible s=${StaticClass.s}`);
+                
+            }
+        }
+
+        class Test{
+            #X=0;
+    //         set X(xVal){
+    //             this.#X=xVal
+    //         }
+    //           get X() {
+    //     return this.#X;
+    // }
+        }
+
+        let t1 = new Test();
+        t1.#X=200;
+        console.log(t1.#X);
+        
+
+        let s1=new StaticClass();
+        let s2=new StaticClass();
+        let s3=new StaticClass();
+        console.log(StaticClass.s);
+        
+
+
+
+        //==================================
+        class CoffeeMachine {
+  #waterLimit = 200;
+
+  #fixWaterAmount(value) {
+    if (value < 0) return 0;
+    if (value > this.#waterLimit) return this.#waterLimit;
+  }
+
+  setWaterAmount(value) {
+    this.#waterLimit = this.#fixWaterAmount(value);
+  }
+
+}
+
+let coffeeMachine = new CoffeeMachine();
+
+// can't access privates from outside of the class
+coffeeMachine.#fixWaterAmount(123); // Error
+coffeeMachine.#waterLimit = 1000; // Error
+    </script>
+</body>
+</html>

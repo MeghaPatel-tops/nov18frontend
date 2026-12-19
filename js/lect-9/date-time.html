@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            padding: 100px 200px;
+            color: white;
+            background-color: black;
+            font-size: 3em;
+        }
+    </style>
+</head>
+<body>
+    <div class="box" id="box"></div>
+    <script>
+        // let now = new Date();
+        // console.log(now);
+
+        // //Y-m-d h:i:s
+        // let nowTime = `${now.getFullYear()}:${now.getMonth()+1}:${now.getDate()}  ${now.getHours()}:${now.getMinutes()}:${now.getSeconds()}`
+
+        // console.log(nowTime);
+
+        function printTime(){
+              let now = new Date();
+        
+
+        //Y-m-d h:i:s
+        let nowTime = `${now.getFullYear()}:${now.getMonth()+1}:${now.getDate()}  ${now.getHours()}:${now.getMinutes()}:${now.getSeconds()}`
+
+        
+        document.getElementById('box').textContent=nowTime
+        }
+
+        setInterval(()=>{
+            printTime()
+        },1000)
+        
+        
+    </script>
+</body>
+</html>

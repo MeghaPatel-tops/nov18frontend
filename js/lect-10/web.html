@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.main{
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+.text-div{
+    display: none;
+    text-align: center;
+}
+.loader {
+    width: 60px;
+    height: 60px;
+    border: 7px solid #ddd;
+    border-top: 7px solid #2563eb;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+</style>
+</head>
+<body>
+
+    <div class="main">
+        <div class="loader" id="loader"></div>
+        <div class="text-div" id="txtdiv">
+            <h1>Welcome To app</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, repellendus, autem unde eaque porro ad repellat ab optio vero molestiae cum, similique libero adipisci nemo distinctio? Sint expedita inventore magnam?</p>
+            <button>Click</button>
+        </div>
+    </div>
+
+
+    <script>
+        setTimeout(()=>{
+            document.getElementById('loader').style.display="none";
+            document.getElementById('txtdiv').style.display="block";
+        },2000)
+    </script>
+</body>
+</html>

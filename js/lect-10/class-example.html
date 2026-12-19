@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        class Category{
+           constructor(cid,cname){
+                this.cid =cid;
+                this.cname=cname;
+           }
+
+           printCat(){
+               console.log(`category id=${this.cid} name=${this.cname}`);
+               
+           }
+
+        }
+
+        let c1 = new Category('c101','Electronics');
+        c1.printCat();
+    </script>
+</body>
+</html>

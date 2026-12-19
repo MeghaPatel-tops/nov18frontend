@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let m=100;//global
+
+        function test(){
+            let flag=1;
+            if(flag){
+                //let msg="Task done";
+                var msg="Task done"
+            }
+            console.log(msg);
+            
+        }
+        test();
+
+        function Outer(){
+           let counter=0;
+           return  function Inner(){
+                counter++;
+                return counter
+            }
+        }
+
+        let inF = Outer();//outer
+        console.log(inF());
+        
+        
+
+    </script>
+</body>
+</html>

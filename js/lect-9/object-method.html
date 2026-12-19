@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let user = {
+            username:"abc",
+            email:"abc@test.com",
+            contact:9099990990
+        }
+        console.log(Object.keys(user));
+        console.log(Object.values(user));
+        console.log(Object.entries(user));
+
+        //array destrcutring
+        let fruits = ['apple','banan','kiwi'];
+        // let f1 = fruits[0];
+        // let f2=fruits[1];
+        // let f3=fruits[2];
+        let [f1,f2,f3]=fruits;
+
+        console.log(f1);
+        console.log(f2);
+        console.log(f3);
+
+        let name = "megha denish patel";
+        let [fname,mname,sname]= name.split(" ");
+        console.log(fname);
+
+        let numArray = [1,2,3,4,5,6,7];
+        let [num1,num2,...rest]= numArray;
+        console.log(num1);
+         console.log(num2);
+         console.log(rest[0]);
+         
+
+         ////object destrcutring
+         let {username,email,contact}=user;
+         console.log(username);
+         
+        
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>

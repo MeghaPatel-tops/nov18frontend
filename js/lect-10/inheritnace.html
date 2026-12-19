@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        class Category{
+           constructor(cid,cname){
+                this.cid =cid;
+                this.cname=cname;
+           }
+
+           printCat(){
+               console.log(`category id=${this.cid} name=${this.cname}`);
+               
+           }
+
+        }
+        class Product extends Category{
+            constructor(pname,price,cid,cname){
+                super(cid,cname)
+                this.pname=pname;
+                this.price=price
+            }
+            printProduct(){
+                console.log(`ProductName=${this.pname} price:${this.price}`);
+                
+            }
+        }
+
+        let product1 = new Product("laptop","21000","c101","Electronics");
+        product1.printCat();
+        product1.printProduct();
+    
+    </script>
+</body>
+</html>
